@@ -29,7 +29,7 @@ O **EscalaCerta** é uma aplicação web para planejar escalas semanais de traba
 
 ## Tecnologias
 
-- [React 18](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) (modo `strict`)
+- [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) (modo `strict`)
 - [Vite](https://vite.dev/)
 - [React Router](https://reactrouter.com/) (navegação entre visões e filtros na URL)
 - CSS puro com variáveis para temas claro/escuro
